@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yöresel Lezzetler</title>
+<style>
+:root{--bg:#faf6ee;--fg:#2a2118;--muted:#7a6f62;--card:#fff;--line:#eadfce;--accent:#a8501c;--accent-fg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1613;--fg:#f3ece2;--muted:#a89d8f;--card:#26211c;--line:#3a322a;--accent:#e08a4f;--accent-fg:#1a1613}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+header{text-align:center;padding:40px 0 24px}
+h1{margin:0 0 8px;font-size:clamp(1.8rem,6vw,2.6rem)}
+header p{margin:0;color:var(--muted)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));padding:12px 0 32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{display:block;width:100%;height:200px;object-fit:cover;background:var(--line)}
+.info{padding:14px 16px 18px}
+.info h3{margin:0 0 4px;font-size:1.1rem}
+.info p{margin:0 0 10px;color:var(--muted);font-size:.9rem}
+.price{font-weight:700;color:var(--accent);font-size:1.1rem}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 18px;text-align:center;margin-bottom:32px}
+.contact h2{margin:0 0 6px}
+.contact p{margin:0 0 16px;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:600;margin:4px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 0 32px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🌰 Yöresel Lezzetler</h1>
+    <p>Doğal ve yöresel ürünler, doğrudan üreticiden.</p>
+  </header>
+
+  <main class="grid">
+
+    <div class="card">
+      <img src="nar-eksisi.jpg" alt="Ev yapımı nar ekşisi">
+      <div class="info">
+        <h3>Nar Ekşisi</h3>
+        <p>Ev yapımı, doğal nar ekşisi.</p>
+        <span class="price">500 ₺ / kg</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="texas-badem.jpg" alt="Texas badem">
+      <div class="info">
+        <h3>Texas Badem</h3>
+        <p>Texas model badem.</p>
+        <span class="price">250 ₺ / kg</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="feraknas-badem.jpg" alt="Feraknas badem">
+      <div class="info">
+        <h3>Feraknas Badem</h3>
+        <p>Feraknas cinsi badem.</p>
+        <span class="price">200 ₺ / kg</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="ceviz.jpg" alt="Ceviz">
+      <div class="info">
+        <h3>Ceviz</h3>
+        <p>Taze, doğal ceviz.</p>
+        <span class="price">250 ₺ / kg</span>
+      </div>
+    </div>
+
+  </main>
+
+  <section class="contact">
+    <h2>Sipariş ve İletişim</h2>
+    <p>Ürünler için bizi arayabilir veya WhatsApp’tan yazabilirsiniz.</p>
+    <a class="btn" href="tel:+905384877815">📞 0538 487 78 15</a>
+    <a class="btn" href="https://wa.me/905384877815">💬 WhatsApp</a>
+  </section>
+
+  <footer>© 2026 Yöresel Lezzetler</footer>
+</div>
+</body>
+</html>
